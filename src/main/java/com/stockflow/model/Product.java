@@ -1,0 +1,1 @@
+package com.stockflow.model; import java.math.BigDecimal;import java.time.Instant;import java.util.UUID;public record Product(UUID id,String name,String description,String sku,BigDecimal price,boolean active,Instant createdAt){}
